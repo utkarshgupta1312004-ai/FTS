@@ -1,5 +1,7 @@
 # File Tracking System (FTS)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django)
+
 **FTS** is a robust web application designed for seamless file movement and tracking between departments within an organization. It provides real-time status updates, secure file handling, and comprehensive dashboards for administrators and users.
 
 ## 🚀 Quick Start Guide
@@ -13,8 +15,8 @@
 
 1.  **Clone the repository (if using Git):**
     ```bash
-    git clone <repository-url>
-    cd ftsapp
+    git clone https://github.com/utkarshgupta1312004-ai/FTS.git
+    cd FTS
     ```
 
 2.  **Create a Virtual Environment:**
@@ -113,11 +115,7 @@ python manage.py migrate
 ```
 
 ### Creating a New User
-To create a regular user (non-admin):
-```bash
-python manage.py createsuperuser
-```
-*(Follow the prompts for the desired user)*
+Use the application's user management interface for regular accounts. Reserve `createsuperuser` for administrators.
 
 ### Static Files
 If you make changes to CSS or JavaScript files, collect static files:
